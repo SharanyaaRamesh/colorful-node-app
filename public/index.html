@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Node Docker App</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial;
+  background: linear-gradient(135deg,#ff6a00,#ee0979);
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.container {
+  background:white;
+  padding:40px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color:#333;
+}
+
+button {
+  background:#4CAF50;
+  border:none;
+  padding:12px 25px;
+  color:white;
+  font-size:16px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+button:hover {
+  background:#45a049;
+}
+
+.card {
+  margin-top:20px;
+  padding:20px;
+  border-radius:10px;
+  background:linear-gradient(45deg,#36d1dc,#5b86e5);
+  color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+<h1>🚀 Node.js Docker App</h1>
+
+<p>This app is running inside Docker</p>
+
+<button onclick="showMessage()">Click Me</button>
+
+<div class="card" id="msg" style="display:none;">
+🎉 Hello! Your Docker + Node.js UI works!
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
